@@ -1,0 +1,20 @@
+{
+  "name": "hyputils",
+  "package": "hyputils",
+  "version": "1.0.0",
+  "title": "مكتبة hyputils — مكتبة hyputils للغة APL للغة APL",
+  "description": "مكتبة hyputils للغة APL. كلمات عربية للغة APL تلف حزمة hyputils.",
+  "entry": "hyputils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hyputils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hyputils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hyputils"
+}
