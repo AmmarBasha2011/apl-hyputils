@@ -3,7 +3,7 @@
  "package": "hyputils",
  "version": "1.0.0",
  "title": "مكتبة hyputils للغة APL",
- "description": "مكتبة hyputils للغة APL. كلمات عربية للغة APL تلف حزمة hyputils.",
+ "description": "التعامل مع تعليقات Hypothes.is بأسماء عربية: البثّ المباشر للتعليقات واتصاله.",
  "entry": "hyputils_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
